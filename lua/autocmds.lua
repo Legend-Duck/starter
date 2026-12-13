@@ -63,5 +63,6 @@ vim.filetype.add({
   },
   filename = {
     ["compose.yaml"] = "yaml.docker-compose",
+    ["rc.local"] = "sh",
   },
 })

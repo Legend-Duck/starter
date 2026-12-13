@@ -21,7 +21,9 @@ return {
   -- If this is set, Conform will run the formatter on save.
   -- It will pass the table to conform.format().
   -- This can also be a function that returns the table.
-  format_on_save = {},
+  format_on_save = {
+    timeout_ms = 1500, -- for Prettier on Windows
+  },
 
   formatters = {
     stylua = {

@@ -1,9 +1,9 @@
-require('nvchad.configs.lspconfig').defaults()
+require("nvchad.configs.lspconfig").defaults()
 
 local servers = {
-  'pyright',
-  'bashls',
-  'docker_language_server',
+  "pyright",
+  -- 'bashls',
+  "docker_language_server",
 }
 vim.lsp.enable(servers)
 

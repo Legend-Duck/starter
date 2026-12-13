@@ -6,8 +6,7 @@
 local M = {}
 
 M.base46 = {
-  -- theme = 'catppuccin', -- outdated
-  theme = 'onedark',
+  theme = "catppuccin-custom",
 
   -- hl_override = {
   --   Comment = { italic = true },
@@ -17,41 +16,41 @@ M.base46 = {
 
 M.ui = {
   statusline = {
-    theme = 'vscode_colored',
+    theme = "vscode_colored",
     order = {
-      'mode',
-      'file',
-      '_help',
-      '_modified',
-      '_readonly',
-      'git',
-      '%=',
-      'lsp_msg',
-      '%=',
-      'diagnostics',
-      'lsp',
-      'cursor',
-      '_percentage',
-      'cwd',
+      "mode",
+      "file",
+      "_help",
+      "_modified",
+      "_readonly",
+      "git",
+      "%=",
+      "lsp_msg",
+      "%=",
+      "diagnostics",
+      "lsp",
+      "cursor",
+      "_percentage",
+      "cwd",
     },
     modules = {
       -- check available highlights with :filter /St_/ highlight
-      _help = '%#St_ft#' .. '%h',
+      _help = "%#St_ft#" .. "%h",
       _modified = function()
-        if vim.api.nvim_get_option_value('modifiable', { buf = 0 }) then
-          return '%#St_lspWarning#' .. '%m' -- show only when modified
+        if vim.api.nvim_get_option_value("modifiable", { buf = 0 }) then
+          return "%#St_lspWarning#" .. "%m" -- show only when modified
         else
-          return '%#St_LspError#' .. '[-]'
+          return "%#St_LspError#" .. "[-]"
         end
       end,
-      _readonly = '%#St_LspError#' .. '%r' .. '%#StText#', -- fix color
-      _percentage = '%#StText#' .. '(%p%%) ',
+      _readonly = "%#St_LspError#" .. "%r" .. "%#StText#", -- fix color
+      _percentage = "%#StText#" .. "(%p%%) ",
     },
   },
 
-  tabufline = {
-    lazyload = false,
-  },
+  -- tabufline = {
+  --   lazyload = false,
+  -- },
 }
 
 -- M.nvdash = { load_on_startup = true }

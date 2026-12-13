@@ -51,7 +51,6 @@ return {
 
   {
     "shortcuts/no-neck-pain.nvim",
-    version = "*",
     cmd = { "NoNeckPain" },
     opts = require("configs.nnp"),
   },
@@ -72,6 +71,11 @@ return {
     config = function()
       require("nvim-ts-autotag").setup()
     end,
+  },
+
+  {
+    "nvim-tree/nvim-web-devicons",
+    version = false,
   },
 
   -- test new blink
