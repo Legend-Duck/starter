@@ -2,6 +2,14 @@ return {
   ensure_installed = {
     --- Language ---
     "python",
+    "java",
+    "go",
+
+    --- Web ---
+    "html",
+    "css",
+    "javascript",
+    "vue",
 
     --- Shell ---
     "powershell",
@@ -20,9 +28,11 @@ return {
     "json",
     "toml",
     "yaml",
+    "ini",
 
     --- Config ---
     "nginx",
+    "caddy",
     "ssh_config",
 
     --- Text ---
