@@ -30,10 +30,16 @@ return {
 
   {
     "nvim-treesitter/nvim-treesitter",
-    lazy = false,
     branch = "main",
-    ft = "checkhealth",
-    opts = require("configs.treesitter"),
+    lazy = false,
+    config = function()
+      local ts = require("nvim-treesitter")
+      -- new version completely removed configs
+      local cfg = require("configs.treesitter")
+      if cfg.ensure_installed then
+        ts.install(cfg.ensure_installed)
+      end
+    end,
   },
 
   --- Custom ---
